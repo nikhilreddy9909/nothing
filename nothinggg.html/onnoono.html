@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Animated Design Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(120deg, #89f7fe 0%, #66a6ff 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px 30px 20px;
+      color: #fff;
+      animation: fadeInDown 1s ease;
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-40px);}
+      to { opacity: 1; transform: translateY(0);}
+    }
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin: 40px 0;
+    }
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+      width: 280px;
+      padding: 30px 20px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      animation: popIn 0.8s cubic-bezier(.68,-0.55,.27,1.55);
+    }
+    .card:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.18);
+    }
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.7);}
+      100% { opacity: 1; transform: scale(1);}
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 28px;
+      background: linear-gradient(90deg, #66a6ff, #89f7fe);
+      color: #fff;
+      border: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+      box-shadow: 0 4px 16px rgba(102,166,255,0.15);
+    }
+    .btn:hover {
+      background: linear-gradient(90deg, #89f7fe, #66a6ff);
+    }
+    footer {
+      text-align: center;
+      color: #fff;
+      padding: 30px 10px 10px 10px;
+      font-size: 1rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Animated Design Website</h1>
+    <p>Modern, smooth, and interactive animations with HTML &amp; CSS</p>
+  </header>
+  <section class="card-container">
+    <div class="card">
+      <h2>Creative Animations</h2>
+      <p>Engage your visitors with beautiful, smooth transitions and effects.</p>
+      <button class="btn">Learn More</button>
+    </div>
+    <div class="card">
+      <h2>Responsive Design</h2>
+      <p>Looks great on all devices, from desktops to smartphones.</p>
+      <button class="btn">See How</button>
+    </div>
+    <div class="card">
+      <h2>Easy to Customize</h2>
+      <p>Modify colors, layout, and animations to fit your brand.</p>
+      <button class="btn">Get Started</button>
+    </div>
+  </section>
